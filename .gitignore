@@ -1,0 +1,9 @@
+staging/
+*.apk
+*.ipa
+*.ipk
+*.zip
+local.properties
+*.jks
+*.keystore
+.DS_Store
